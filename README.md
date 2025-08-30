@@ -162,18 +162,10 @@ WeatherApp/
 - Simulator-Tests für verschiedene Geräte
 - Location-Simulation in Xcode
 
-## Zukünftige Erweiterungen
-
-- [ ] Push-Benachrichtigungen für Wetterwarnungen
-- [ ] Widget für iOS Home Screen
-- [ ] Apple Watch Companion App
-- [ ] Offline-Modus mit lokalen Daten
-- [ ] Radar und Satellitenkarten
-- [ ] Wetter-Trends und Verlaufsdaten
 
 ## Lizenz
 
-Dieses Projekt wurde als Bachelorarbeit entwickelt.
+Das Projekt ist frei nutzbar.
 
 ## Support
 
